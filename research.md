@@ -15,6 +15,8 @@ Recently, I have become interested in bridging cognitive science and social psyc
 **Works in progress** 
 * A paper on Kane's torn decisions (under review)
 * A paper on a critique of Mele's compatibilism
+* A paper on causalism about passive action
+* A paper on terminating deliberation
 * A paper on loving and separating
 * A paper on reasons to begin to love
 * A paper on deliberation when seeing each other
@@ -23,6 +25,7 @@ Recently, I have become interested in bridging cognitive science and social psyc
 * A paper on fake news and free speech
 * A paper on a critique of pragmatic skepticism
 * A paper on value management in science
+* A paper on the confounding problem in sex discrimination
 * A paper on duties to oneself
 
 <br>
