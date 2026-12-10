@@ -22,6 +22,7 @@ Recently, I have become interested in bridging cognitive science and social psyc
 * A paper on deliberation when seeing each other
 * A paper on fast friends
 * A paper on beliefs relevant to race, gender, and culture
+* A paper on the normative aspects of echo chambers
 * A paper on fake news and free speech
 * A paper on a critique of pragmatic skepticism
 * A paper on value management in science
