@@ -13,7 +13,7 @@ My dissertation lies at the intersection of action theory and moral psychology, 
 I am interested in the following topics:
 - Action theory: nonactional decision, practical deciding, skilled action, disability, and shared agency
 - Moral psychology: romantic love, friendship, blame and praise, self-pity, loneliness, absurdity, and the meaning of life
-- Social epistemology: echo chambers, epistemic hinges, and irrelevant influences
+- Social epistemology: echo chambers, epistemic hinges, doxastic wronging, and irrelevant influences
 - Philosophy of science: values in science, norms in causation, and ethics of AI
 - Ethics: relational morality, claim-rights, and duties to oneself
 
