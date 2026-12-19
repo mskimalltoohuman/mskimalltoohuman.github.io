@@ -5,7 +5,7 @@ slug: /research
 ---
 My research focuses on what is not up to us, what we take as our own, what brings us together, and what keeps us apart.
 
-My dissertation lies at the intersection of action theory and moral psychology, especially actions related to love, with the tentative title "Loving as a Mental Passive Action" (advisor: Stephen Kearns). Its motivating question comes from Harry Frankfurt's remark: "Love **captivates** us, but even while we are its captive we find that it is in some way **liberating**" (Frankfurt 1993, "On the Necessity of Ideals").<br>
+My dissertation lies at the intersection of action theory and moral psychology, especially actions related to love, with the tentative title "Loving as a Mental Passive Action" (advisor: Stephen Kearns). Its motivating question comes from Harry Frankfurt's remark: "Love *captivates* us, but even while we are its captive we find that it is in some way *liberating*" (Frankfurt 1993, "On the Necessity of Ideals").<br>
 It has three chapters:
 1. **Action for love**: Three views about the reasons for love have been proposed: the No-Reasons View (there are no reasons to love someone), the Qualities View (we love someone for their qualities), and the Particularity View (we love them for their particularity or irreplaceability). While the last two offer competing accounts, I argue that they can be reconciled at the level of the mental files we have for perceiving the would-be beloved. Next, I defend a refined version of the No-Reasons View, according to which the love-initiating action is one reflected in indeterminacy at the neural processing level.
 2. **Action of love**: Regarding the deliberation involved in deciding to love someone by accepting them as a partner, I ask what exactly we deliberate about. To answer this, I first consider the cognitive and conative aspects of the deliberation, drawing on a philosophical debate about young Koreans' dating, between epistemic uncertainty (whether Suzy genuinely loves me) and volitional indecisiveness (whether I endorse my affection for Suzy). I then identify what moral considerations are involved in this deliberation, in terms of what reciprocal attitudes we would take toward each other.
@@ -42,13 +42,15 @@ I am interested in the following topics:
 <br>
 
 I also have philosophical interests in issues specific to Korean society. Here are some topics I intend to work on in the near or far future.
-- about the secular partisanship of the nominal and dogmatic K-Christians
-- about the burden and fatigue of some(썸) relationships ('some': a romantic yet ambiguous stage prior to becoming partners)
-- about responsibility and accountability in cases of disaster(참사)
-- about the meaning of 'jiral(지랄)' (IMO, a kind of bullshit involving certain evaluative judgments)
-- about moral attitudinal barriers to living together between disabled and non-disabled people
-- about the 2024 Korean medical strike as a form of collective bargaining
-- about structural injustice toward the disabled, the illegal protests of Solidarity Against Disability Discrimination(전장연), and disability-related political correctness
-- about the phenomenon of *hikikomori* and social withdrawal among Korean youth
-- about the ethics of celebrity, particularly concerning *de dicto* moral motivation and the asymmetry of morality
-- about an anarchist approach to political obligation regarding mandatory military service
+<ul style="list-style-type: circle;">
+  <li>about the secular partisanship of the nominal and dogmatic K-Christians</li>
+  <li>about the burden and fatigue of some(썸) relationships ('some': a romantic yet ambiguous stage prior to becoming partners)</li>
+  <li>about responsibility and accountability in cases of disaster(참사)</li>
+  <li>about the meaning of 'jiral(지랄)' (IMO, a kind of bullshit involving certain evaluative judgments)</li>
+  <li>about moral attitudinal barriers to living together between disabled and non-disabled people</li>
+  <li>about the 2024 Korean medical strike as a form of collective bargaining</li>
+  <li>about structural injustice toward the disabled, the illegal protests of Solidarity Against Disability Discrimination(전장연), and disability-related political correctness</li>
+  <li>about the phenomenon of *hikikomori* and social withdrawal among Korean youth</li>
+  <li>about the ethics of celebrity, particularly concerning *de dicto* moral motivation and the asymmetry of morality</li>
+  <li>about an anarchist approach to political obligation regarding mandatory military service</li>
+</ul>
