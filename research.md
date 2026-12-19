@@ -51,7 +51,7 @@ I also have philosophical interests in issues specific to Korean society. Here a
   <li>about moral attitudinal barriers to living together between disabled and non-disabled people</li>
   <li>about the 2024 Korean medical strike as a form of collective bargaining</li>
   <li>about structural injustice toward the disabled, the illegal protests of Solidarity Against Disability Discrimination(전장연), and disability-related political correctness</li>
-  <li>about the phenomenon of *hikikomori* and social withdrawal among Korean youth</li>
-  <li>about the ethics of celebrity, particularly concerning *de dicto* moral motivation and the asymmetry of morality</li>
+  <li>about the phenomenon of <em>hikikomori</em> and social withdrawal among Korean youth</li>
+  <li>about the ethics of celebrity, particularly concerning <em>de dicto</em> moral motivation and the asymmetry of morality</li>
   <li>about an anarchist approach to political obligation regarding mandatory military service</li>
 </ul>
