@@ -11,11 +11,13 @@ My dissertation lies at the intersection of action theory and moral psychology, 
 3. **Action out of love**: Referring to Luther's words, "Here I stand; I can do no other," Frankfurt argues that love can place us under a volitional necessity. Interestingly, this necessity is liberating and reveals who we truly are. I ask three questions about such cases, where love takes away our freedom: What actions are we necessarily bound to do because of love? What actions become unthinkable for us because of love? And what role does this lack of freedom under volitional necessity play in forming our selves?
 
 I am interested in the following topics:
-- Action theory: nonactional decision, practical deciding, skilled action, disability, and shared agency
-- Moral psychology: romantic love, friendship, blame and praise, self-pity, loneliness, absurdity, and the meaning of life
-- Social epistemology: echo chambers, epistemic hinges, doxastic wronging, and irrelevant influences
-- Philosophy of science: values in science, norms in causation, and ethics of AI
-- Ethics: relational morality, claim-rights, and duties to oneself
+<ul class="topics">
+  <li><strong>Action theory:</strong> nonactional decision, practical deciding, skilled action, disability, and shared agency</li>
+  <li><strong>Moral psychology:</strong> romantic love, friendship, blame and praise, self-pity, loneliness, absurdity, and the meaning of life</li>
+  <li><strong>Social epistemology:</strong> echo chambers, epistemic hinges, doxastic wronging, and irrelevant influences</li>
+  <li><strong>Philosophy of science:</strong> values in science, norms in causation, and ethics of AI</li>
+  <li><strong>Ethics:</strong> relational morality, claim-rights, and duties to oneself</li>
+</ul>
 
 <br>
 
