@@ -23,7 +23,7 @@ I am interested in the following topics:
 
 **Works in progress** 
 <ul style="list-style-type: circle;">
-  <li>A paper on Kane's torn decisions (under review)</li>
+  <li>A paper on Kane's torn decisions</li>
   <li>A paper on a critique of Mele's compatibilism</li>
   <li>A paper on causalism about passive action</li>
   <li>A paper on terminating deliberation</li>
